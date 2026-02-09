@@ -15,13 +15,3 @@ Ansible роль для установки и настройки Vector.
   roles:
     - role: vector_role
       vector_version: "0.40.0"
-
-
-## 🚨 Шаг 3: Создаем роль Lighthouse
-
-```bash
-# Создаем каркас роли
-ansible-galaxy role init roles/lighthouse-role
-
-# Создаем директорию для шаблонов
-mkdir -p roles/lighthouse-role/templates
